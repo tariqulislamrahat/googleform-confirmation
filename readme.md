@@ -4,12 +4,12 @@ A robust Google Apps Script template for handling Google Form submissions with a
 
 ## Features
 
-- 🆔 **Unique ID Generation**: Automatically generates sequential IDs based on presentation/submission types
-- 📧 **Email Confirmations**: Sends personalized confirmation emails to participants
-- 🏷️ **Categorized IDs**: Different ID formats for different submission types (e.g., EVENT2025-PP-000001, EVENT2025-PD-000002)
-- ⚡ **Real-time Processing**: Triggers automatically on form submission
-- 🛡️ **Error Handling**: Comprehensive error logging and validation
-- 🔧 **Highly Configurable**: Easy customization through CONFIG section
+-  **Unique ID Generation**: Automatically generates sequential IDs based on presentation/submission types
+-  **Email Confirmations**: Sends personalized confirmation emails to participants
+-  **Categorized IDs**: Different ID formats for different submission types (e.g., EVENT2025-PP-000001, EVENT2025-PD-000002)
+-  **Real-time Processing**: Triggers automatically on form submission
+-  **Error Handling**: Comprehensive error logging and validation
+-  **Highly Configurable**: Easy customization through CONFIG section
 
 ## Use Cases
 
